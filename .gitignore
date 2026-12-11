@@ -1,0 +1,49 @@
+# Compiled executables
+*.exe
+*.dll
+*.o
+*.obj
+*.a
+*.lib
+*.out
+*.pdb
+
+# Build directories
+build/
+bin/
+dist/
+Debug/
+Release/
+
+# Secret keys
+*.key
+*.psk
+*.pem
+*.pfx
+*.p12
+secrets/
+.env
+.env.*
+
+# Local test data
+test_data/
+received/
+output/
+*.log
+
+# IDE configuration
+.vscode/
+.idea/
+.vs/
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Private coursework documents
+*.doc
+*.docx
+*.pdf
+*.ppt
+*.pptx
