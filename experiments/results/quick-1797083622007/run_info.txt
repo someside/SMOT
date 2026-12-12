@@ -1,0 +1,11 @@
+mode=quick
+compiler=15.2.0
+cplusplus=201703
+fast_repeats=1
+bulk_repeats=1
+warmup_per_case=1
+clock=steady_clock
+network=TCP IPv4 loopback
+tcp_connect_excluded=true
+filesystem_io_excluded=true
+data=synthetic binary

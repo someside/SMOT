@@ -1,0 +1,6 @@
+case,count,min_content_bytes,max_content_bytes,raw_content_bytes,encoded_before_padding_bytes,padded_bytes,padding_only_bytes,padding_pct_of_encoded,padding_and_metadata_pct_of_raw
+equal_1KiB,4,1024,1024,4096,4192,16384,12192,290.839695,300.000000
+equal_64KiB,4,65536,65536,262144,262240,278528,16288,6.211104,6.250000
+near_boundary,4,4000,4200,16396,16492,32768,16276,98.690274,99.853623
+unequal_moderate,4,8192,65536,122880,122976,278528,155552,126.489722,126.666667
+unequal_large,4,1024,1048576,1051648,1051744,4210688,3158944,300.352938,300.389484
