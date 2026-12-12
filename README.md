@@ -26,7 +26,18 @@ SMOT 是一个面向密码学课程实验的多选一不经意传输（Oblivious
 
 ## 快速开始
 
-### 环境要求
+### 直接运行（推荐）
+
+1. 下载 [SMOT.exe](https://github.com/someside/SMOT/releases/latest/download/SMOT.exe)。
+2. 双击运行软件。
+3. 打开两个实例，分别作为发送方和接收方。
+4. 生成并加载相同的 PSK，开始传输。
+
+适用于 Windows 10 / 11 (x64)。
+
+### 从源码构建
+
+#### 环境要求
 
 | 组件 | 要求 |
 | --- | --- |
@@ -45,7 +56,7 @@ windres --version
 mingw32-make --version
 ```
 
-### 获取与编译
+#### 获取与编译
 
 ```powershell
 git clone https://github.com/someside/SMOT.git
