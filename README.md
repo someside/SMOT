@@ -7,6 +7,7 @@
 ![Crypto](https://img.shields.io/badge/crypto-SM2%20%7C%20SM3%20%7C%20SM4-0F766E)
 ![OT](https://img.shields.io/badge/OT-1--out--of--N-123344)
 ![Dependencies](https://img.shields.io/badge/third--party%20libraries-none-64748B)
+[![Download SMOT](https://img.shields.io/badge/Download-SMOT.exe-0F766E?style=for-the-badge&logo=windows)](https://github.com/someside/SMOT/releases/latest/download/SMOT.exe)
 
 SMOT 是一个面向密码学课程实验的多选一不经意传输（Oblivious Transfer，OT）系统。项目采用 C++17，从大整数运算、椭圆曲线和国密密码原语出发，自主实现 OT 协议、预共享密钥认证、网络报文封装和文件传输，并提供命令行及原生 Win32 图形界面。
 
