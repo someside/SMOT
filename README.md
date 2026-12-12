@@ -111,6 +111,8 @@ New-Item -ItemType Directory -Force "$env:LOCALAPPDATA\SMOT" | Out-Null
 
 ### 2. 图形界面
 
+![SMOT GUI](docs/images/gui.png)
+
 ```powershell
 Start-Process .\build\smot.exe
 Start-Process .\build\smot.exe
