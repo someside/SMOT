@@ -26,6 +26,8 @@ SMOT 是一个面向密码学课程实验的多选一不经意传输（Oblivious
 
 ## 快速开始
 
+有直接运行和从源码构建、编译两种方式。
+
 ### 直接运行（推荐）
 
 1. 下载 [SMOT.exe](https://github.com/someside/SMOT/releases/latest/download/SMOT.exe)。
