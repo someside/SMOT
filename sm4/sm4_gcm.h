@@ -182,29 +182,50 @@ private:
         const Bytes& input,
         Block counter
     ) const {
-        Bytes output(input.size());
 
-        std::size_t i = 0;
+        const std::size_t n = input.size();
 
-        while (i < input.size()) {
+        Bytes output(n);
+
+        // 完整分组覆盖的字节数
+        const std::size_t full = n - n % 16;
+
+        // =====================================
+        // 1. 处理完整的 128 bit 分组
+        // =====================================
+
+        for (std::size_t i = 0; i < full; i += 16) {
 
             Block stream =
                 sm4_.encryptBlock(counter);
 
-            std::size_t len = std::min(
-                std::size_t(16),
-                input.size() - i
-            );
+            for (std::size_t j = 0; j < 16; ++j) {
 
-            for (std::size_t j = 0; j < len; j++) {
                 output[i + j] =
                     input[i + j] ^ stream[j];
             }
 
-            i += len;
-
-            if (i < input.size()) {
+            // 仅在仍有数据需要处理时更新计数器
+            if (i + 16 < n) {
                 inc32(counter);
+            }
+        }
+
+        // =====================================
+        // 2. 处理不足 128 bit 的尾部数据
+        // =====================================
+
+        if (full < n) {
+
+            Block stream =
+                sm4_.encryptBlock(counter);
+
+            const std::size_t remaining = n - full;
+
+            for (std::size_t j = 0; j < remaining; ++j) {
+
+                output.at(full + j) =
+                    input.at(full + j) ^ stream[j];
             }
         }
 
